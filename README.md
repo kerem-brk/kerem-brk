@@ -11,7 +11,6 @@
 ###
 
 <p align="left">
-✨ Creating bugs since 2023 😅<br>
 📚 I'm currently learning Arduino, PLC and Embedded Systems<br>
 🎯 Goals: Improve myself in robotics and automation systems<br>
 🎲 Fun fact: I love building and breaking things to learn how they work
